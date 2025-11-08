@@ -1,0 +1,8 @@
+.learnMoreForm {
+  border-radius: 5px;
+  display: flex;
+  flex-direction: row;
+  max-width: 712px;
+  overflow: hidden;
+  width: 100%;
+}

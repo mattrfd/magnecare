@@ -1,0 +1,137 @@
+.networkSectionContent {
+  background-color: var(--dark-blue);
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  height: auto;
+  max-width: 1320px;
+  position: absolute;
+  padding: 40px;
+  right: 0;
+  top: 530px;
+  width: 100%;
+  z-index: 10;
+}
+
+.networkSectionContentContainer {
+  align-items: flex-start;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 40px;
+  justify-content: space-between;
+  position: relative;
+}
+
+.networkSectionContentRow {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 64px;
+}
+
+.networkSectionHeader {
+  color: var(--white);
+  font-family: var(--font-messina-sans), Arial, Helvetica, sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  letter-spacing: -2.5%;
+  line-height: 129%;
+  max-width: 885px;
+}
+
+.networkSectionHeaderAccent {
+  font-family: var(--font-messina-serif), Arial, sans-serif;
+  font-style: italic;;
+}
+
+.networkSectionImage {
+  background-image: url('/assets/img-1.png');
+  background-size: 100%;
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  height: 673px;
+  left: -20%;
+  max-width: 928px;
+  position: absolute;
+  top: -100px;
+  width: 100%;
+  z-index: 8;
+}
+
+.networkSectionMap {
+  height: auto;
+  width: 100%;
+}
+
+.networkSectionMarker {
+  height: 140px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: auto;
+}
+
+.networkSectionSvg {
+  height: 180px;
+  width: auto;
+  right: 40px;
+  position: absolute;
+  top: 120px;
+  z-index: 9;
+}
+
+.networkSectionContentText {
+  color: var(--white);
+  font-family: var(--font-messina-sans), Arial, Helvetica, sans-serif;
+  font-size: 19.72px;
+  font-weight: 400;
+  letter-spacing: 1.5%;
+  line-height: 165%;
+  opacity: 60%;
+}
+
+.networkSectionWrapper {
+  height: 1390px;
+  margin: 0 auto;
+  max-width: 1435px;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .networkSectionContent {
+    padding: 80px;
+  }
+
+  .networkSectionHeader {
+    font-size: 67.67px;
+  }
+
+  .networkSectionSvg {
+    height: 264px;
+    right: 120px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .networkSectionContentRow {
+    flex-direction: row;
+    gap: 100px;
+  }
+
+  .networkSectionImage {
+    left: 0;
+  }
+
+  .networkSectionMap {
+    height: auto;
+    width: 640px;
+  }
+
+  .networkSectionMarker {
+    height: 203px;
+    width: auto;
+  }
+}

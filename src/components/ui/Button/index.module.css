@@ -1,0 +1,33 @@
+.button {
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-krona-one), Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  position: relative;
+  outline: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.primaryButton {
+  background-color: var(--orange);
+  box-shadow: 0px 0px 54px 0px #FF763B99;
+  color: var(--dark-blue);
+  padding: 24px 32px;
+  min-height: 48px;
+}
+
+.secondaryButton {
+  background-color: transparent;
+  color: var(--white);
+  opacity: 60%;
+}
+
+@media (min-width: 768px) {
+  .primaryButton {
+    font-size: 16px;
+    padding: 0px 56px;
+  }
+}

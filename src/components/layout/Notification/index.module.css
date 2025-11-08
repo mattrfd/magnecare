@@ -1,0 +1,32 @@
+.notification {
+  align-items: center;
+  background-color: var(--dark-blue);
+  box-shadow: 0px 0px 54px 0px #000000BF;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  padding: 14px 24px;
+  position: absolute;
+  width: 100%;
+  z-index: 10;
+}
+
+.notificationText {
+  color: var(--white);
+  font-family: var(--font-messina-sans), Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0%;
+  line-height: 164%;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .notification {
+    padding: 14px 40px;
+  }
+
+  .notificationText {
+    font-size: 16px;
+  }
+}

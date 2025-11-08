@@ -1,0 +1,33 @@
+.inputWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.input {
+  padding: 20px 24px;
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid #E5F2F854;
+  border-bottom-left-radius: 5px;
+  border-top-left-radius: 5px;
+  background-color: #E5F2F80D;
+  color: var(--white);
+  font-family: var(--font-messina-sans), Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  transition: all 0.2s ease-in-out;
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.input::placeholder {
+  color: var(--white);
+  opacity: 52%;
+}
+
+@media (min-width: 768px) {
+  .input {
+    font-size: 25px;
+    padding: 16px 24px;
+  }
+}

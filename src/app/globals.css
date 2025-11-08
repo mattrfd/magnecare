@@ -1,8 +1,14 @@
 :root {
+  --black: #001A2E;
   --blue: #003E6D;
   --dark-blue: #00192C;
+  --light-blue: #54C9FF;
   --orange: #FF763C;
   --white: #E5F2F8;
+  --white-alpha: #E5F2F854;
+  --font-messina-sans: var(--font-messina-sans);
+  --font-krona-one: var(--font-krona-one);
+  --font-messina-serif: var(--font-messina-serif);
 }
 
 html,
@@ -14,7 +20,7 @@ body {
 body {
   color: var(--white);
   background-color: var(--blue);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-messina-sans), Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
