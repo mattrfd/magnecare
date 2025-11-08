@@ -1,4 +1,3 @@
-// Page Content Constants
 // Centralized location for all page text content to enable easy content management
 
 // Home Page Content
