@@ -1,6 +1,8 @@
 :root {
-  --background: #003E6D;
-  --foreground: #E5F2F8;
+  --blue: #003E6D;
+  --dark-blue: #00192C;
+  --orange: #FF763C;
+  --white: #E5F2F8;
 }
 
 html,
@@ -10,8 +12,8 @@ body {
 }
 
 body {
-  color: var(--foreground);
-  background-color: var(--background);
+  color: var(--white);
+  background-color: var(--blue);
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
